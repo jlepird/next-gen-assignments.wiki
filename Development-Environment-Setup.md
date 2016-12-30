@@ -66,10 +66,10 @@ Finally, setup all the required tables and populate them with the initial data b
 after you've `cd`ed into your local repository.
 
 ### Starting the Server
-Once you've completed the previous, `cd` into the repository and run the following to start your local server:
+Once you've completed the previous steps, `cd` into the repository and run the following to start your local server:
 
 ```
 php -S 0.0.0.0:8000 &
 ```
 
-You will be able to access the website by navigating to `0.0.0.0:8000` in any browser.
+You will be able to access the website by navigating to `0.0.0.0:8000` in any web browser.
