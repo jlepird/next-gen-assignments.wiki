@@ -5,7 +5,7 @@ This page provides an overview of how developer's edits ultimately reach the end
 We'll now provide a brief overview of the purpose of each of the tools. 
 
 #### Github
-Github synchronizes development work across multiple developers. The code displayed [here](https://github.com/jlepird/next-gen-assignments) is the most up-to-date version available. Each developer has a copy of this code on his/her computers. 
+Github synchronizes development work across multiple developers. The code displayed [here](https://github.com/jlepird/next-gen-assignments) is the most up-to-date version available. Each developer has a copy of this code on his/her computer. 
 Developers update their local copy by running `git pull` and can post their changes with `git push`. 
 
 Git also provides numerous other functions, for example, [development statistics](https://github.com/jlepird/next-gen-assignments/graphs/contributors) and this wiki.
