@@ -1,0 +1,5 @@
+This wiki documents the "View Billet" page. This page can only be accessed via the "Find a Billet" page or by the billet owners when they click on the "View as Airman" link. 
+
+The billet viewed by this page is determined by the `$_GET["billet"]` parameter in the URL: for example, `/billets/view?billet=abc` will show the billet with `posn` value of `abc`. Based on this GET value, the page will load `billets/table.php` and populate it with the appropriate values. It then uses jQuery to make all the elements non-editable. 
+
+The only other interesting behavior here regards branching logic on displaying contact info. The page sources `billet/displayContact.php`, which queries `billetData` for whether or not the billet owner opted-in to showing their contact information. Based on the query result, the page will then either display the contact info or give the airman a message indicating that the billet owner has opted-out of contacting VML members.
