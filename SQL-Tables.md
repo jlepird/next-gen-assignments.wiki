@@ -69,6 +69,9 @@ This table is the complement of `airmanPrefs`.
 #### acqLevels
 This table decodes the acquisition codes used by AFPC into human-readable words. 
 
+#### coreCodes
+This table decodes AFSCs into English.
+
 #### favorites
 This table lists positions that users have favorited. For example, if user `timmy` favorites billet `abc`, then the following entry will appear:
 
